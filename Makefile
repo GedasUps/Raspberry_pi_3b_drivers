@@ -1,1 +1,1 @@
-obj-$(CONFIG_LED_BLINCK_MOD) += my_blinking_led.o
+obj-$(CONFIG_BLINCK_DEV_MOD) += blink_led_dev.o

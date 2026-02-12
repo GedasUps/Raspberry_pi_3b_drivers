@@ -1,5 +1,5 @@
-config LED_BLINCK_MOD
-        tristate "Mod for LED turn on and off and blinker option"
+config BLINCK_DEV_MOD
+        tristate "Mod for LED turn on and off and blinker option creates driver in /dev"
         default n
         help
           This option enables a simple LED blinker or just switch.
