@@ -1,0 +1,1 @@
+obj-$(CONFIG_LED_BLINCK_MOD) += my_blinking_led.o
